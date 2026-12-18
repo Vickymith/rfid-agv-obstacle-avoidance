@@ -40,10 +40,10 @@ The result is more flexible and scalable than RFID-only or fixed-track designs, 
 
 ## Team
 
-- Mahanth T
 - Monish Mithun M
-- Parvathynathan K
 - Pornesh C S
+- Parvathynathan K
+- Mahanth T
 
 Department of Electronics & Communication Engineering, KGiSL Institute of Technology, Coimbatore — under the supervision of Ms. P. Nandhini, Assistant Professor.
 
