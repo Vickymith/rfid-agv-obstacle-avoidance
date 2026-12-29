@@ -7,15 +7,12 @@
  * L293D : IN1..IN4 -> PB0, PB1, PB2, PB4
  *         ENA -> PB3 (OC0, Timer0 fast PWM), ENB -> PD7 (OC2, Timer2 fast PWM)
  *
- * Behaviour (same as the original Arduino sketch):
+ * Behaviour :
  *   - Drives forward, stops if an obstacle is closer than OBSTACLE_CM.
  *   - RFID tags give commands: LEFT / RIGHT (timed turn, then forward),
  *     WAIT / STOP (halt until restarted).
  *
- * Build : avr-gcc -mmcu=atmega32 -DF_CPU=16000000UL -Os -Wall -o agv.elf main.c
- *         avr-objcopy -O ihex agv.elf agv.hex
- * NOTE  : set the fuses for an external 16 MHz crystal before flashing
- *         (check with a fuse calculator; wrong fuses can lock the chip).
+ *
  */
 
 #ifndef F_CPU
